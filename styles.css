@@ -1,0 +1,211 @@
+/* General Styles */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  background: #f7fff7;
+}
+
+/* Header */
+header {
+  background: #193a24;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 10%;
+}
+
+header .logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+header .logo span {
+  color: #50C878;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+}
+nav a:hover {
+  color: #50C878;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(rgba(85, 124, 86, 0.7), rgba(71, 102, 72, 0.7)), url('images/hero.jpg') center/cover no-repeat;
+  color: white;
+}
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+.hero p {
+  font-size: 1.2rem;
+}
+
+/* Cakes Section */
+.cakes {
+  padding: 50px 10%;
+  text-align: center;
+}
+.cakes h2 {
+  margin-bottom: 30px;
+  font-size: 2rem;
+  color: #193a24;
+}
+.cake-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.cake-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cake-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+.cake-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.cake-card h3 {
+  margin: 10px 0 0;
+  font-size: 1.2rem;
+  color: #3c2a21;
+  text-align: center;
+}
+
+/* Page Content */
+.page-content {
+  padding: 50px 10%;
+  max-width: 900px;
+  margin: auto;
+}
+.page-content h1 {
+  font-size: 2rem;
+  color: #3c2a21;
+  margin-bottom: 20px;
+}
+.page-content p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Contact Info (Text Based) */
+.contact-info {
+  text-align: center;
+}
+.contact-box {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  margin: 25px auto;
+  max-width: 500px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #3c2a21;
+}
+.contact-box strong {
+  color: #e7c27d;
+}
+
+/* Footer */
+footer {
+  background: #193a24;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .cake-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+  nav {
+    margin-top: 10px;
+  }
+  .cake-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  padding-top: 60px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.8);
+}
+
+.modal-content {
+  margin: auto;
+  display: block;
+  max-width: 90%;
+  max-height: 80vh;
+  border-radius: 12px;
+}
+
+#modal-caption {
+  margin: 15px auto;
+  text-align: center;
+  color: #fff;
+  font-size: 1.2rem;
+}
+
+.modal-close {
+  position: absolute;
+  top: 15px;
+  right: 35px;
+  color: #fff;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contact-box a {
+  color: #193a24;            /* matches your theme */
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.contact-box a:hover,
+.contact-box a:focus {
+  color: #50C878;
+  text-decoration: underline;
+}
+
+/* Make sure nothing above this box blocks clicks */
+.contact-box {
+  pointer-events: auto;
+  position: relative;
+  z-index: 10;
+}
+

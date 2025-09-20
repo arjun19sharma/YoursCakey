@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yours Cakey - Exquisite handcrafted cakes for every occasion. Explore our rich collection of premium cakes.">
+  <meta name="keywords" content="cakes, premium cakes, Yours Cakey, birthday cakes, wedding cakes, desserts">
+  <meta name="author" content="Yours Cakey">
+  <title>Yours Cakey | Home</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">Yours <span>Cakey</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+  <h1>Welcome to Yours Cakey</h1>
+  
+  <p>Based in Thane, Maharashtra, and founded in 2020, we bring you delicious cakes with love and care.</p>
+  <p>At Yours Cakey, we believe in creating cakes that delight both the eyes and the taste buds. From custom cakes made exactly how you envision to our carefully displayed selection of mouth-watering treats, we ensure every cake is prepared with the highest standards of hygiene and quality. Enjoy rich flavors at the best prices and find the perfect cake for any occasion!</p>
+  </div>
+</section>
+
+
+  <!-- Cakes Section -->
+ <section class="cakes">
+  <h2>Our Cakes</h2>
+  <div class="cake-grid">
+    <div class="cake-card"><img src="images/cake1.png" alt="Cake 1" onclick="openModal(this)"><h3>Cake 1</h3></div>
+    <div class="cake-card"><img src="images/cake2.png" alt="Cake 2" onclick="openModal(this)"><h3>Cake 2</h3></div>
+    <div class="cake-card"><img src="images/cake3.jpg" alt="Cake 3" onclick="openModal(this)"><h3>Cake 3</h3></div>
+    <div class="cake-card"><img src="images/cake4.png" alt="Cake 4" onclick="openModal(this)"><h3>Cake 4</h3></div>
+    <div class="cake-card"><img src="images/cake5.png" alt="Cake 5" onclick="openModal(this)"><h3>Cake 5</h3></div>
+    <div class="cake-card"><img src="images/cake6.jpg" alt="Cake 6" onclick="openModal(this)"><h3>Cake 6</h3></div>
+    <div class="cake-card"><img src="images/cake7.jpg" alt="Cake 7" onclick="openModal(this)"><h3>Cake 7</h3></div>
+    <div class="cake-card"><img src="images/cake8.jpg" alt="Cake 8" onclick="openModal(this)"><h3>Cake 8</h3></div>
+    <div class="cake-card"><img src="images/cake9.jpg" alt="Cake 9" onclick="openModal(this)"><h3>Cake 9</h3></div>
+  </div>
+</section>
+
+<!-- Modal for full image -->
+<div id="modal" class="modal" onclick="closeModal()">
+  <span class="modal-close">&times;</span>
+  <img class="modal-content" id="modal-img">
+  <div id="modal-caption"></div>
+</div>
+
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Yours Cakey | All Rights Reserved</p>
+  </footer>
+
+   <!-- java -->
+<script>
+function openModal(img) {
+  document.getElementById('modal').style.display = "block";
+  document.getElementById('modal-img').src = img.src;
+  document.getElementById('modal-caption').innerText = img.alt;
+}
+
+function closeModal() {
+  document.getElementById('modal').style.display = "none";
+}
+</script>
+
+ <!-- In your existing <style> tag or CSS file -->
+<style>
+  /* Elegant font for whole website */
+  body {
+    font-family: 'Playfair Display', serif;
+    color: #333;
+  }
+
+  /* Only the logo text in the header */
+  .logo {
+    font-family: 'Great Vibes', cursive;
+    font-size: 36px; /* adjust size as needed */
+  }
+
+  /* Keep other headings normal */
+  h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+  }
+
+  p {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+</style>
+
+
+</body>
+</html>
